@@ -1,0 +1,8 @@
+name = "v4v-music-player"
+main = "index.js"
+compatibility_date = "2024-01-01"
+workers_dev = true
+
+routes = [
+  { pattern = "music.maximumsats.com/*", zone_name = "maximumsats.com" }
+]
